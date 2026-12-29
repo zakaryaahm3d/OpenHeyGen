@@ -9,4 +9,6 @@
 | C-005 | Preview playback speed | 2026-12-29 | missed existing work at first | - | Rejected | Already on main; also built earlier in PR 29. Close own PR 34 |
 | C-006 | Vulnerable image-size under pptxgenjs (npm audit, 2 high) | 2026-12-30 | checked installed builds | 1 | Rejected | No pptxgenjs build imports it, so the app cannot reach it |
 | C-007 | 7 browser tests fail on main | 2026-12-30 | diagnosed | 1 | Rejected | Test machine: 4 pass when renderer and tests use one browser (PLAYWRIGHT_CHANNEL=chromium); 3 codec tests need an AAC encoder this Linux browser lacks |
-| C-008 | Play stalls at 00:00 in headless WebKit with WAV recordings | 2026-12-30 | not yet checked | 1 | Unconfirmed; may be missing audio device | |
+| C-008 | Play stalls at 00:00 in headless WebKit | 2026-12-30 | diagnosed | 1 | Rejected | That WebKit never answers decodeAudioData, even for a valid WAV on a blank page |
+| C-009 | Imported subtitles keep style and character codes | 2026-12-30 | commits, branches, PR refs to 141 | 1 | Pushed | |
+| C-010 | Calendar import keeps a literal \n in event titles | 2026-12-30 | not yet checked | 6 | Candidate, unconfirmed | |

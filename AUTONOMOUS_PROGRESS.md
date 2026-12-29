@@ -26,3 +26,9 @@ level-matching setting.
 ## Update (2026-12-30, later)
 - Investigated C-006 and C-007; both rejected (see registry). No new product bug found in them.
 - Next: C-008, then a fresh correctness review.
+
+## Scheduled run (2026-12-30, 04:33 PKT)
+- Pushed subtitle-codes (C-009). Rejected C-008.
+- PRs 136-140 are open upstream. PR 135 (another contributor) overlaps the caption-speed part of pacing-check.
+- PR 140 is this tracker, so new notes go on branch tracker-notes to keep them out of that PR.
+- Next: review the CSV and calendar importers (C-010).
