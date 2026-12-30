@@ -32,3 +32,6 @@ level-matching setting.
 - PRs 136-140 are open upstream. PR 135 (another contributor) overlaps the caption-speed part of pacing-check.
 - PR 140 is this tracker, so new notes go on branch tracker-notes to keep them out of that PR.
 - Next: review the CSV and calendar importers (C-010).
+
+## Scheduled run (2026-12-30, 09:17 PKT)
+- Importer review done; pushed csv-encoding (C-011). The queue is finished and no further run is scheduled.
